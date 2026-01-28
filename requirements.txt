@@ -1,0 +1,9 @@
+flask>=3.0.0
+requests>=2.31.0
+opencv-python-headless>=4.9.0
+numpy>=1.26.0
+scenedetect>=0.6.2
+yt-dlp>=2024.1.0
+google-generativeai>=0.3.0
+httpx>=0.26.0
+pyjwt>=2.8.0

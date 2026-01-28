@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  ugc-generator:
+    build: .
+    ports:
+      - "5000:5000"
+    environment:
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - KLING_API_KEY=${KLING_API_KEY}
+      - KLING_API_SECRET=${KLING_API_SECRET}
+    volumes:
+      - ./output:/app/output
+      - ./characters:/app/characters
+    restart: unless-stopped
